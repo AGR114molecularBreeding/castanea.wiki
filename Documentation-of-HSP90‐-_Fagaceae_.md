@@ -16,7 +16,7 @@ Welcome to the HSP90-_Fagaceae_ wiki! Here you will find the documentation of th
 
 ---
 
-## <a id="information"></a>  Information on Fagaceae
+## <a id="information"></a>  Information on _Fagaceae_
 This section provides taxonomic descriptions of key species within the Fagaceae family (e.g., _Castanea crenata_, _Castanea sativa_, _Quercus suber_), accompanied by high-quality images and an interactive map. The map displays both the natural habitats and regions where these species have been introduced. Users can explore specific species by selecting them from the dedicated selection box.
 
 ![Module 1](https://github.com/AGR114molecularBreeding/castanea/blob/main/HSP90/Wiki%20figures/1.PNG?raw=true)

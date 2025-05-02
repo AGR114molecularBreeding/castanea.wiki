@@ -1,6 +1,6 @@
 __## HSP90-Fagaceae: An Interactive R Shiny App for Centralizing Genomic Data of Heat Shock Protein in _Fagaceae _Species
 
-Welcome to the HSP90-Fagaceae wiki! Here you will find the documentation of this Shiny app. In this section, the structure of this tool is presented, along with a brief description of each module, including examples of inputs and outputs where relevant.
+Welcome to the HSP90-_Fagaceae_ wiki! Here you will find the documentation of this Shiny app. In this section, the structure of this tool is presented, along with a brief description of each module, including examples of inputs and outputs where relevant.
 
 
 ## 🧩 App Modules Overview

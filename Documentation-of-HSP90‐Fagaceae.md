@@ -40,7 +40,7 @@ Provides downloadable protein sequences in FASTA format corresponding to the HSP
 ## <a id="tree"></a>  Phylogenetic Tree
 Displays a visual representation of the phylogenetic relationship between HSP90 proteins across the _Fagaceae_ species analyzed in this study. The phylogeneticc tree can be dowloaded in Newick format, enabling further exploration with other tools. 
 
-![Module 4](https://github.com/AGR114molecularBreeding/castanea/blob/main/HSP90/Wiki%20figures/4.PNG?raw=true)
+![Module 4](https://github.com/AGR114molecularBreeding/castanea/blob/main/HSP90/Wiki%20figures/9.PNG?raw=true)
 
 <br>
 

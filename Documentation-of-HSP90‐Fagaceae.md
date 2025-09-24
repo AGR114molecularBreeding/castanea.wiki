@@ -42,6 +42,10 @@ Displays a visual representation of the phylogenetic relationship between HSP90 
 
 ![Module 4](https://github.com/AGR114molecularBreeding/castanea/blob/main/HSP90/Wiki%20figures/9.PNG?raw=true)
 
+This module also offers an interactive HSP90 phylogeny viewer integrated with the iTOL platform. Users can zoom, explore, collapse or expand clades, search for specific identifiers, and view bootstrap support values within the app. The tree can be customized and exported as an image for further use.
+
+![Module 4](https://github.com/AGR114molecularBreeding/castanea/blob/main/HSP90/Wiki%20figures/10.PNG?raw=true)
+
 <br>
 
 ## <a id="blastp"></a> BLASTp
